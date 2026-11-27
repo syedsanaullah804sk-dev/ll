@@ -1,0 +1,22 @@
+
+body {
+    font-family: Arial;
+    margin: 30px;
+}
+
+.container {
+    width: 350px;
+    margin: auto;
+}
+
+input {
+    padding: 5px;
+}
+
+li {
+    margin: 10px 0;
+}
+
+.completed {
+    text-decoration: line-through;
+}
